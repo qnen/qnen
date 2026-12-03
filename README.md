@@ -2,8 +2,6 @@
   <img src="./assets/owl.png" alt="Gabriel Brecci · Platform Engineering" width="100%" />
 </p>
 
-<p align="center"><strong>Tech Lead at Lerian · Fintech</strong></p>
-
 <p align="center">
   <img src="./assets/engineering-focus.png" alt="Engineering Focus: Backend and Distributed Systems; Relational Data and Caching; Cloud-Native Development and Deployment; Identity and Access Management; Observability and Reliability; Fintech and License Management; CI/CD and Agentic Automation." width="100%" />
 </p>
