@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="84" viewBox="0 0 850 84">
+<title>Identity &amp; Access Management</title>
+<rect x="1" y="1" width="848" height="82" rx="13" fill="#121212" stroke="#EAB308" stroke-width="2"/>
+<path d="M5 64Q60 8 122 42T239 27M5 72Q60 16 122 50T239 35M5 80Q60 24 122 58T239 43" fill="none" stroke="#FACC15" opacity=".23"/>
+<path d="M239 14v56" stroke="#EAB308" opacity=".6"/>
+<path d="M22 0 44 9v17c0 12-10 23-22 30C10 49 0 38 0 26V9zM22 20a5 5 0 1 0 0 10 5 5 0 1 0 0-10m0 10v10" transform="translate(97 14)" fill="none" stroke="#FACC15" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="260" y="51" fill="#FFF2CD" font-family="system-ui,sans-serif" font-size="27" font-weight="650">Identity &amp; Access Management</text>
+</svg>

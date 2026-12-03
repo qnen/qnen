@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="84" viewBox="0 0 850 84">
+<title>Backend &amp; Distributed Systems</title>
+<rect x="1" y="1" width="848" height="82" rx="13" fill="#121212" stroke="#EAB308" stroke-width="2"/>
+<path d="M5 64Q60 8 122 42T239 27M5 72Q60 16 122 50T239 35M5 80Q60 24 122 58T239 43" fill="none" stroke="#FACC15" opacity=".23"/>
+<path d="M239 14v56" stroke="#EAB308" opacity=".6"/>
+<path d="M0 0h44v14H0zM0 21h44v14H0zM0 42h44v14H0zM6 7h3m-3 21h3m-3 21h3" transform="translate(97 14)" fill="none" stroke="#FACC15" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="260" y="51" fill="#FFF2CD" font-family="system-ui,sans-serif" font-size="27" font-weight="650">Backend &amp; Distributed Systems</text>
+</svg>
