@@ -14,7 +14,7 @@
   </picture><picture>
     <img
       src="./assets/technologies.png"
-      alt="Technologies: Go and TypeScript; PostgreSQL and Redis; AWS, Docker, Kubernetes and Terraform; GitHub Actions, OpenTelemetry and Grafana; Casdoor and Keygen."
+      alt="Technologies: Backend &amp; APIs — Go, TypeScript, Java, Node.js, NestJS, GraphQL and gRPC; Data &amp; Messaging — PostgreSQL, Aurora MySQL, MongoDB, Redis / Valkey and Kafka; Cloud &amp; Infrastructure — AWS, Docker, Kubernetes and Terraform; IAM Platforms — Casdoor, Keycloak, ZITADEL, FusionAuth, OAuth 2.0 / OIDC, RBAC and Casbin; Observability — OpenTelemetry, Grafana, Prometheus, Jaeger, Datadog, Loki and Tempo; Delivery &amp; Licensing — GitHub Actions, Gradle and Keygen."
       width="100%"
     />
   </picture>
